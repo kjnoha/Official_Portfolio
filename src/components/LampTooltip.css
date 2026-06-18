@@ -1,0 +1,35 @@
+.lamp-tooltip-content {
+  z-index: 1050;
+  overflow: hidden;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  animation: tooltipFadeZoom 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transform-origin: var(--radix-tooltip-content-transform-origin);
+}
+
+.lamp-tooltip-content[data-side='bottom'] {
+  border-top-width: 1px;
+  border-top-color: var(--accent);
+  box-shadow: 8px -10px 10px -13px rgba(37,99,235,0.7), -8px -9px 10px -13px rgba(37,99,235,0.7), 0px -23px 40px -10px rgba(37,99,235,0.4);
+  animation: tooltipSlideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme='dark'] .lamp-tooltip-content[data-side='bottom'] {
+  box-shadow: 8px -10px 10px -13px rgba(255,255,255,0.7), -8px -9px 10px -13px rgba(255,255,255,0.7), 0px -23px 40px -10px rgba(255,255,255,0.5);
+}
+
+@keyframes tooltipFadeZoom {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes tooltipSlideUp {
+  from { opacity: 0; transform: translateY(-5px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}

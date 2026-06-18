@@ -1,0 +1,98 @@
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  background-color: var(--bg-card);
+  padding: 3rem;
+  border-radius: 2rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--card-shadow);
+}
+
+.about-text {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-text strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.about-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-card {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.about-card:hover {
+  transform: translateX(10px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
+}
+
+.about-card-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 0.75rem;
+  background-color: rgba(var(--accent-rgb, 56, 189, 248), 0.1);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+[data-theme='light'] .about-card-icon {
+  background-color: rgba(37, 99, 235, 0.1); /* fallback for light mode accent */
+}
+
+.about-card h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.about-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-card:hover {
+    transform: translateY(-5px) translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    gap: 2rem;
+  }
+}
+

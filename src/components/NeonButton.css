@@ -1,0 +1,50 @@
+.neon-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  background-color: rgba(var(--accent-rgb, 59, 130, 246), 0.05);
+  border: 1px solid rgba(var(--accent-rgb, 59, 130, 246), 0.2);
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.neon-button:hover {
+  background-color: transparent;
+}
+
+.neon-line-top, .neon-line-bottom {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  width: 75%;
+  margin: 0 auto;
+  background: linear-gradient(to right, transparent, var(--accent), transparent);
+  transition: opacity 0.5s ease-in-out;
+}
+
+.neon-line-top {
+  top: 0;
+  opacity: 0;
+}
+
+.neon-button:hover .neon-line-top {
+  opacity: 1;
+}
+
+.neon-line-bottom {
+  bottom: 0;
+  opacity: 0;
+}
+
+.neon-button:hover .neon-line-bottom {
+  opacity: 0.4;
+}
